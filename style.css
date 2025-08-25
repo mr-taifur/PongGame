@@ -1,0 +1,115 @@
+body {
+    background: linear-gradient(135deg, #222 0%, #333 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+#game-container {
+    position: relative;
+    padding: 32px 40px 40px 40px;
+    border-radius: 18px;
+    background: rgba(30, 30, 30, 0.95);
+    box-shadow: 0 8px 48px #000a;
+}
+
+#pong-canvas {
+    background: #111;
+    display: block;
+    margin: 0 auto;
+    border: 3px solid #fff;
+    border-radius: 12px;
+    box-shadow: 0 0 32px #0ff, 0 0 8px #000;
+    transition: box-shadow 0.3s, border-color 0.2s;
+}
+
+#pong-canvas:hover, #pong-canvas:active {
+    border-color: #0ff;
+    box-shadow: 0 0 48px #0ff, 0 0 16px #fff;
+}
+
+#scoreboard {
+    position: absolute;
+    top: 18px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #fff;
+    font-size: 2.4em;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-shadow: 0 0 12px #0ff, 0 0 8px #888;
+    pointer-events: none;
+    padding: 8px 32px;
+    border-radius: 8px;
+    background: rgba(0,0,0,0.35);
+    border: 2px solid #0ff;
+}
+
+#start-btn, #restart-btn, #end-btn {
+    display: block;
+    margin: 32px auto 0 auto;
+    padding: 12px 36px;
+    font-size: 1.2em;
+    font-weight: 600;
+    color: #fff;
+    background: linear-gradient(90deg, #0ff 0%, #08f 100%);
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 2px 12px #0ff5;
+    cursor: pointer;
+    transition: background 0.2s, box-shadow 0.2s, transform 0.1s;
+}
+
+#start-btn:hover, #restart-btn:hover, #end-btn:hover {
+    background: linear-gradient(90deg, #08f 0%, #0ff 100%);
+    box-shadow: 0 4px 24px #0ff8;
+    transform: scale(1.05);
+}
+
+#easy-btn, #hard-btn, #veryhard-btn {
+    display: inline-block;
+    margin: 16px 8px 0 8px;
+    padding: 12px 36px;
+    font-size: 1.2em;
+    font-weight: 600;
+    color: #fff;
+    background: linear-gradient(90deg, #0ff 0%, #08f 100%);
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 2px 12px #0ff5;
+    cursor: pointer;
+    transition: background 0.2s, box-shadow 0.2s, transform 0.1s;
+}
+
+#easy-btn:hover, #hard-btn:hover, #veryhard-btn:hover {
+    background: linear-gradient(90deg, #08f 0%, #0ff 100%);
+    box-shadow: 0 4px 24px #0ff8;
+    transform: scale(1.05);
+}
+
+#start-btn:active, #restart-btn:active, #end-btn:active {
+    transform: scale(0.98);
+}
+
+#easy-btn:active, #hard-btn:active, #veryhard-btn:active {
+    transform: scale(0.98);
+}
+
+/* Center mode buttons above the canvas */
+#mode-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    position: absolute;
+    top: -64px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+    width: auto;
+}
+
+/* Place this container in your HTML around the mode buttons */
